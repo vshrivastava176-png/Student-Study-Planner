@@ -1,0 +1,32 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Study Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Student Study Planner</h1>
+    <p>Manage your daily study tasks</p>
+
+    <input type="text" id="task" placeholder="Enter your task">
+    <button onclick="addTask()">Add Task</button>
+
+    <ul id="taskList"></ul>
+
+    <script>
+        function addTask() {
+            let task = document.getElementById("task").value;
+
+            if (task !== "") {
+                let li = document.createElement("li");
+                li.textContent = task;
+                document.getElementById("taskList").appendChild(li);
+                document.getElementById("task").value = "";
+            }
+        }
+    </script>
+
+</body>
+</html>
